@@ -1,0 +1,109 @@
+
+.advent-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.advent-card {
+  position: relative;
+  min-height: 150px;
+  padding: 16px;
+  border: 1px solid rgba(214, 184, 121, 0.2);
+  border-radius: 13px;
+  background: #1a2a24;
+  color: var(--cream);
+  text-align: left;
+  cursor: pointer;
+  transition:
+    transform 0.3s ease,
+    border-color 0.3s ease,
+    background 0.3s ease;
+  overflow: hidden;
+}
+
+.advent-card:not(:disabled):hover {
+  transform: translateY(-6px);
+  border-color: var(--gold);
+  background: #24372e;
+}
+
+.card-top,
+.card-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.card-day {
+  font-family: 'Playfair Display', serif;
+  font-size: 23px;
+}
+
+.card-top svg,
+.card-center svg {
+  color: var(--gold);
+}
+
+.card-center {
+  display: flex;
+  justify-content: center;
+  margin: 17px 0;
+  color: var(--gold);
+}
+
+.card-bottom {
+  color: var(--muted);
+  font-size: 10px;
+}
+
+.advent-card.rose {
+  border-top: 2px solid #b77c83;
+}
+
+.advent-card.gold {
+  border-top: 2px solid #c4a65e;
+}
+
+.advent-card.green {
+  border-top: 2px solid #65977c;
+}
+
+.advent-card.locked {
+  opacity: 0.48;
+  cursor: not-allowed;
+}
+
+.advent-card.opened {
+  background: #263b30;
+}
+
+.advent-card.opened .card-bottom {
+  color: var(--gold);
+}
+
+@media (max-width: 700px) {
+  .advent-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 11px;
+  }
+
+  .advent-card {
+    min-height: 125px;
+    padding: 12px;
+  }
+
+  .card-center {
+    margin: 12px 0;
+  }
+
+  .card-day {
+    font-size: 19px;
+  }
+}
+
+@media (max-width: 380px) {
+  .advent-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

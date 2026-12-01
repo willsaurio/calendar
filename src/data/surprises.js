@@ -1,0 +1,202 @@
+
+export const surprises = [
+  {
+    day: 1,
+    type: "message",
+    title: "Un comienzo especial",
+    description: "Hoy comienza una aventura de 24 días. Quiero que cada día recuerdes lo especial que eres para mí.",
+    icon: "heart",
+    color: "rose"
+  },
+  {
+    day: 2,
+    type: "activity",
+    title: "Un pequeño reto",
+    description: "Hoy quiero que compartamos algo que nos haga reír. ¡Cuéntame tu recuerdo favorito!",
+    icon: "sparkles",
+    color: "gold"
+  },
+  {
+    day: 3,
+    type: "photo",
+    title: "Un recuerdo bonito",
+    description: "Una fotografía que representa un momento especial.",
+    image: null,
+    icon: "image",
+    color: "green"
+  },
+  {
+    day: 4,
+    type: "message",
+    title: "Algo que quiero decirte",
+    description: "Hay personas que hacen que los días normales se conviertan en momentos extraordinarios. Tú eres una de ellas.",
+    icon: "mail",
+    color: "rose"
+  },
+  {
+    day: 5,
+    type: "video",
+    title: "Un video especial",
+    description: "Hoy tenemos un recuerdo en movimiento.",
+    videoUrl: "",
+    icon: "video",
+    color: "gold"
+  },
+  {
+    day: 6,
+    type: "activity",
+    title: "Nuestra cita",
+    description: "Hoy toca una cita especial. Elige una película y preparemos algo rico.",
+    icon: "gift",
+    color: "green"
+  },
+  {
+    day: 7,
+    type: "message",
+    title: "Siete razones",
+    description: "Una semana de sorpresas y muchas razones para sonreír.",
+    icon: "heart",
+    color: "rose"
+  },
+  {
+    day: 8,
+    type: "photo",
+    title: "Una fotografía",
+    description: "Otro recuerdo que merece un lugar especial.",
+    image: null,
+    icon: "image",
+    color: "gold"
+  },
+  {
+    day: 9,
+    type: "message",
+    title: "Mi deseo",
+    description: "Deseo que nunca nos falten motivos para sonreír juntos.",
+    icon: "star",
+    color: "green"
+  },
+  {
+    day: 10,
+    type: "activity",
+    title: "Un desafío",
+    description: "Hoy debemos hacer algo que nunca hayamos hecho juntos.",
+    icon: "sparkles",
+    color: "rose"
+  },
+  {
+    day: 11,
+    type: "message",
+    title: "Un detalle",
+    description: "Los pequeños detalles son los que construyen los grandes recuerdos.",
+    icon: "heart",
+    color: "gold"
+  },
+  {
+    day: 12,
+    type: "photo",
+    title: "Un momento nuestro",
+    description: "Una imagen para recordar lo bonito de compartir.",
+    image: null,
+    icon: "image",
+    color: "green"
+  },
+  {
+    day: 13,
+    type: "message",
+    title: "Mitad del camino",
+    description: "Ya estamos más cerca de Navidad. Gracias por formar parte de esta historia.",
+    icon: "mail",
+    color: "rose"
+  },
+  {
+    day: 14,
+    type: "activity",
+    title: "Noche especial",
+    description: "Hoy toca preparar algo especial y disfrutar de nuestra compañía.",
+    icon: "gift",
+    color: "gold"
+  },
+  {
+    day: 15,
+    type: "message",
+    title: "Un pensamiento",
+    description: "A veces no hacen falta grandes palabras para expresar lo importante que alguien es.",
+    icon: "heart",
+    color: "green"
+  },
+  {
+    day: 16,
+    type: "video",
+    title: "Un recuerdo en video",
+    description: "Un pequeño video preparado especialmente para ti.",
+    videoUrl: "",
+    icon: "video",
+    color: "rose"
+  },
+  {
+    day: 17,
+    type: "activity",
+    title: "Nuestro momento",
+    description: "Hoy vamos a recordar nuestros mejores momentos juntos.",
+    icon: "sparkles",
+    color: "gold"
+  },
+  {
+    day: 18,
+    type: "message",
+    title: "Gracias",
+    description: "Gracias por cada sonrisa, cada conversación y cada momento compartido.",
+    icon: "heart",
+    color: "green"
+  },
+  {
+    day: 19,
+    type: "photo",
+    title: "Un recuerdo más",
+    description: "Una fotografía que quiero guardar para siempre.",
+    image: null,
+    icon: "image",
+    color: "rose"
+  },
+  {
+    day: 20,
+    type: "activity",
+    title: "Un deseo",
+    description: "Escribe un deseo que quieras cumplir conmigo.",
+    icon: "star",
+    color: "gold"
+  },
+  {
+    day: 21,
+    type: "message",
+    title: "Cuenta regresiva",
+    description: "La Navidad está cada vez más cerca y todavía quedan muchas sorpresas.",
+    icon: "mail",
+    color: "green"
+  },
+  {
+    day: 22,
+    type: "photo",
+    title: "Nuestra historia",
+    description: "Cada fotografía guarda una historia que vale la pena recordar.",
+    image: null,
+    icon: "image",
+    color: "rose"
+  },
+  {
+    day: 23,
+    type: "message",
+    title: "Casi Navidad",
+    description: "Mañana será un día especial. Espero que disfrutes cada sorpresa.",
+    icon: "heart",
+    color: "gold"
+  },
+  {
+    day: 24,
+    type: "gift",
+    title: "Feliz Navidad",
+    description: "Este calendario termina, pero nuestra historia continúa. Feliz Navidad. Gracias por ser parte de mi vida.",
+    icon: "gift",
+    color: "green"
+  }
+];
