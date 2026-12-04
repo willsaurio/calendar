@@ -17,14 +17,14 @@ export const surprises = [
     color: "gold"
   },
   {
-    day: 3,
-    type: "photo",
-    title: "Un recuerdo bonito",
-    description: "Una fotografía que representa un momento especial.",
-    image: null,
-    icon: "image",
-    color: "green"
-  },
+  day: 3,
+  type: "photo",
+  title: "Un recuerdo bonito",
+  description: "Una fotografía que representa un momento especial.",
+  image: "/image/image.png",
+  icon: "image",
+  color: "green"
+},
   {
     day: 4,
     type: "message",
