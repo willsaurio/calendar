@@ -20,7 +20,7 @@ export const surprises = [
   day: 3,
   type: "photo",
   title: "Un recuerdo bonito",
-  description: "Una fotografía que representa un momento especial.",
+  description: "Una fotografía que representa un momento especial, donde te gusta comer conmigo una foto de vida que se llama me gusta alimentarte.",
   image: "/image/image.png",
   icon: "image",
   color: "green"
