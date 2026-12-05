@@ -29,7 +29,7 @@ export const surprises = [
     day: 4,
     type: "message",
     title: "Algo que quiero decirte",
-    description: "Hay personas que hacen que los días normales se conviertan en momentos extraordinarios. Tú eres una de ellas, una persona sin igual capaz de combertir cualquier momento en algo divertido y creativo, sos la mejor persona que tuve la dicha de conocer este tiempo y que seas capaz de ser un ejemplo a seguir me llena energia y orgullo, tu capacidad de ser la persona en la persona que uno puede decir ella sabe controlar a sus niños asi que controla el mundo.",
+    description: "Hay personas que hacen que los días normales se conviertan en momentos extraordinarios. Tú eres una de ellas, una persona sin igual capaz de convertir cualquier momento en algo divertido y creativo, sos la mejor persona que tuve la dicha de conocer este tiempo y que seas capaz de ser un ejemplo a seguir me llena energia y orgullo, tu capacidad de ser la persona en la persona que uno puede decir ella sabe controlar a sus niños asi que controla el mundo.",
     icon: "mail",
     color: "rose"
   },
