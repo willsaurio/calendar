@@ -34,14 +34,14 @@ export const surprises = [
     color: "rose"
   },
   {
-    day: 5,
-    type: "video",
-    title: "Un video especial",
-    description: "Hoy tenemos un recuerdo en movimiento.",
-    videoUrl: "/public/videos/sorpresa.mp4",
-    icon: "video",
-    color: "gold"
-  },
+  day: 5,
+  type: "video",
+  title: "Un video especial",
+  description: "Hoy tenemos un recuerdo en movimiento.",
+  videoUrl: "/videos/sorpresa-convertida.mp4",
+  icon: "video",
+  color: "green"
+},
   {
     day: 6,
     type: "activity",
