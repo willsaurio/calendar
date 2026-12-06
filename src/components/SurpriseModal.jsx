@@ -63,13 +63,27 @@ export default function SurpriseModal({ surprise, onClose }) {
           </div>
         )}
 
-        {surprise.type === "video" && surprise.videoUrl && (
-          <video
-            className="surprise-video"
-            src={surprise.videoUrl}
-            controls
-          />
-        )}
+        {surprise.type === "video" && (
+  <div className="video-container">
+    {surprise.videoUrl ? (
+      <video
+        className="surprise-video"
+        src={surprise.videoUrl}
+        controls
+        playsInline
+        preload="metadata"
+        poster={surprise.poster || undefined}
+      >
+        Tu navegador no puede reproducir este video.
+      </video>
+    ) : (
+      <div className="media-placeholder">
+        <Video size={30} />
+        <span>Próximamente habrá un video especial</span>
+      </div>
+    )}
+  </div>
+)}
 
         <div className="modal-footer">
           <Heart size={15} fill="currentColor" />
