@@ -38,7 +38,7 @@ export const surprises = [
     type: "video",
     title: "Un video especial",
     description: "Hoy tenemos un recuerdo en movimiento.",
-    videoUrl: "/public/video/video1.mp4",
+    videoUrl: "/public/videos/sorpresa.mp4",
     icon: "video",
     color: "gold"
   },
