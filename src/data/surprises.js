@@ -63,7 +63,7 @@ export const surprises = [
     type: "photo",
     title: "Una fotografía",
     description: "un regalo muy especial con la personas mas especial en el mundo, te amooooo",
-    image: "/public/image/image1.png",
+    image: "/image/image1.png",
     icon: "image",
     color: "gold"
   },
