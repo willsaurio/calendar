@@ -62,8 +62,8 @@ export const surprises = [
     day: 8,
     type: "photo",
     title: "Una fotografía",
-    description: "Otro recuerdo que merece un lugar especial.",
-    image: null,
+    description: "un regalo muy especial con la personas mas especial en el mundo, te amooooo",
+    image: "/public/image/image1.png",
     icon: "image",
     color: "gold"
   },
@@ -71,7 +71,7 @@ export const surprises = [
     day: 9,
     type: "message",
     title: "Mi deseo",
-    description: "Deseo que nunca nos falten motivos para sonreír juntos.",
+    description: "mi deseo mas grande es pasar contigo todos los dias de mi vida, jugar, ver series, pagar impuesto, tener una casita bonita y un sillon reclinable.",
     icon: "star",
     color: "green"
   },
