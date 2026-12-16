@@ -96,7 +96,7 @@ export const surprises = [
     type: "photo",
     title: "Un momento nuestro",
     description: "Una imagen para recordar lo bonito de compartir.",
-    image: null,
+    image: "/image/image2.png",
     icon: "image",
     color: "green"
   },
@@ -111,8 +111,8 @@ export const surprises = [
   {
     day: 14,
     type: "activity",
-    title: "Noche especial",
-    description: "Hoy toca preparar algo especial y disfrutar de nuestra compañía.",
+    title: "Cupon especial",
+    description: "Cupon especial para una actividad juntos. se canjea cuando estamos juntos, mas que nada para hacer el frutifantastico, te amo mucho y quiero que sepas que eres la mejor persona que me ha dado la dicha de conocer",
     icon: "gift",
     color: "gold"
   },
