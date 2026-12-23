@@ -129,7 +129,7 @@ export const surprises = [
     type: "video",
     title: "Un recuerdo en video",
     description: "Un pequeño video preparado especialmente para ti.",
-    videoUrl: "",
+    videoUrl: "/videos/sorpresa-convertida2.mp4",
     icon: "video",
     color: "rose"
   },
@@ -153,8 +153,8 @@ export const surprises = [
     day: 19,
     type: "photo",
     title: "Un recuerdo más",
-    description: "Una fotografía que quiero guardar para siempre.",
-    image: null,
+    description: "Una fotografía que quiero guardar para siempre, tu y yo con petunia de las petunias.",
+    image: "/image/image3.png",
     icon: "image",
     color: "rose"
   },
@@ -162,7 +162,7 @@ export const surprises = [
     day: 20,
     type: "activity",
     title: "Un deseo",
-    description: "Escribe un deseo que quieras cumplir conmigo.",
+    description: "Escribe un deseo que quieras cumplir conmigo, yo ya lo cumpli te tengo en mi vida el mejor deseo que pude pedir.",
     icon: "star",
     color: "gold"
   },
@@ -179,7 +179,7 @@ export const surprises = [
     type: "photo",
     title: "Nuestra historia",
     description: "Cada fotografía guarda una historia que vale la pena recordar.",
-    image: null,
+    image: "/image/image4.png",
     icon: "image",
     color: "rose"
   },
